@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - MoodMate</title>
+    <meta name="description" content="MoodMate Terms of Service - Privacy-first mental health tracking with proper medical disclaimers">
+    <meta name="keywords" content="terms of service, mental health, mood tracking, medical disclaimer, privacy first">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://muhammadmohsinnisar.github.io/MoodMate-Releases/terms-of-service.html">
+    <meta property="og:title" content="Terms of Service - MoodMate">
+    <meta property="og:description" content="Privacy-first mental health tracking with proper medical disclaimers">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://muhammadmohsinnisar.github.io/MoodMate-Releases/terms-of-service.html">
+    <meta property="twitter:title" content="Terms of Service - MoodMate">
+    <meta property="twitter:description" content="Privacy-first mental health tracking with proper medical disclaimers">
+
+    <style>
+        /* Mental Health Design System Colors */
+        :root {
+            --calm-blue-50: #E3F2FD;
+            --calm-blue-100: #BBDEFB;
+            --calm-blue-600: #1E88E5;
+            --calm-blue-800: #1565C0;
+            --healing-green-50: #E8F5E8;
+            --healing-green-600: #43A047;
+            --mindful-teal-50: #E0F2F1;
+            --mindful-teal-600: #00ACC1;
+            --warm-gray-100: #F5F5F5;
+            --warm-gray-600: #757575;
+            --warm-gray-800: #424242;
+            --error-coral: #FF5252;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--warm-gray-800);
+            background: linear-gradient(135deg, var(--calm-blue-50) 0%, var(--healing-green-50) 50%, var(--mindful-teal-50) 100%);
+            min-height: 100vh;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        .header {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            border: 1px solid var(--calm-blue-100);
+        }
+
+        .header h1 {
+            color: var(--calm-blue-800);
+            font-size: 2.5rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .header .subtitle {
+            color: var(--mindful-teal-600);
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .header .last-updated {
+            background: var(--healing-green-50);
+            color: var(--healing-green-600);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            display: inline-block;
+        }
+
+        /* Navigation */
+        .nav {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            border: 1px solid var(--calm-blue-100);
+        }
+
+        .nav h3 {
+            color: var(--calm-blue-800);
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .nav a {
+            color: var(--mindful-teal-600);
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 8px;
+            background: var(--mindful-teal-50);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+
+        .nav a:hover {
+            background: var(--mindful-teal-600);
+            color: white;
+            transform: translateY(-1px);
+        }
+
+        /* Content */
+        .content {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            border: 1px solid var(--calm-blue-100);
+        }
+
+        h2 {
+            color: var(--calm-blue-800);
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin: 30px 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--calm-blue-100);
+        }
+
+        h2:first-child {
+            margin-top: 0;
+        }
+
+        h3 {
+            color: var(--mindful-teal-600);
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin: 25px 0 15px 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+            line-height: 1.7;
+            font-size: 1rem;
+        }
+
+        ul, ol {
+            margin: 15px 0 15px 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        strong {
+            color: var(--calm-blue-800);
+            font-weight: 600;
+        }
+
+        /* Medical disclaimer highlight */
+        .medical-disclaimer {
+            background: linear-gradient(135deg, #ffebee, #fff3e0);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 25px 0;
+            border-left: 4px solid var(--error-coral);
+            border: 1px solid #ffcdd2;
+        }
+
+        .medical-disclaimer h3 {
+            color: var(--error-coral);
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .medical-disclaimer p {
+            font-weight: 500;
+            color: #d84315;
+        }
+
+        /* Privacy highlight */
+        .privacy-highlight {
+            background: linear-gradient(135deg, var(--healing-green-50), var(--calm-blue-50));
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border-left: 4px solid var(--healing-green-600);
+        }
+
+        .privacy-highlight p {
+            margin-bottom: 0;
+            font-weight: 500;
+            color: var(--warm-gray-800);
+        }
+
+        /* Contact section */
+        .contact-info {
+            background: var(--calm-blue-50);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border: 1px solid var(--calm-blue-100);
+        }
+
+        .contact-info a {
+            color: var(--calm-blue-600);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        .footer {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 30px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            border: 1px solid var(--calm-blue-100);
+        }
+
+        .footer p {
+            margin-bottom: 0;
+            font-style: italic;
+            color: var(--warm-gray-600);
+        }
+
+        /* Emergency section */
+        .emergency-info {
+            background: linear-gradient(135deg, #ffecec, #fff0f0);
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border-left: 4px solid var(--error-coral);
+            border: 1px solid #ffcdd2;
+        }
+
+        .emergency-info h4 {
+            color: var(--error-coral);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .header .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            .nav ul {
+                flex-direction: column;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            h3 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>📋 Terms of Service</h1>
+            <div class="subtitle">MoodMate - Privacy-First Mental Health Tracker</div>
+            <div class="last-updated">Last updated: December 2024</div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="nav">
+            <h3>Quick Navigation:</h3>
+            <ul>
+                <li><a href="#acceptance">Acceptance of Terms</a></li>
+                <li><a href="#description">Description of Service</a></li>
+                <li><a href="#privacy">Privacy & Data Protection</a></li>
+                <li><a href="#responsibilities">User Responsibilities</a></li>
+                <li><a href="#medical-disclaimer">Medical Disclaimer</a></li>
+                <li><a href="#intellectual-property">Intellectual Property</a></li>
+                <li><a href="#liability">Limitation of Liability</a></li>
+                <li><a href="#availability">App Availability</a></li>
+                <li><a href="#termination">Termination</a></li>
+                <li><a href="#changes">Changes to Terms</a></li>
+                <li><a href="#contact">Contact Information</a></li>
+            </ul>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <h2 id="acceptance">1. Acceptance of Terms</h2>
+            <p>By downloading, installing, or using the MoodMate mobile application ("App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use our App.</p>
+
+            <h2 id="description">2. Description of Service</h2>
+            <p>MoodMate is a mental health and mood tracking application that helps users:</p>
+            <ul>
+                <li>Log and track their daily moods and emotions</li>
+                <li>Visualize emotional patterns and trends</li>
+                <li>Receive gentle reminders for mood check-ins</li>
+                <li>Export their personal mood data</li>
+            </ul>
+            <p><strong>Important:</strong> MoodMate is designed for personal wellness tracking and is not a substitute for professional mental health treatment.</p>
+
+            <h2 id="privacy">3. Privacy and Data Protection</h2>
+            
+            <div class="privacy-highlight">
+                <h3>Your Data Stays on Your Device</h3>
+                <ul>
+                    <li>All your mood data is stored locally on your device only</li>
+                    <li>We do not collect, store, or transmit your personal or mood data</li>
+                    <li>You have complete control over your data</li>
+                    <li>No account registration or login required</li>
+                </ul>
+            </div>
+            
+            <p>For complete details, please review our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+
+            <h2 id="responsibilities">4. User Responsibilities</h2>
+            
+            <h3>Appropriate Use</h3>
+            <p>You agree to use MoodMate:</p>
+            <ul>
+                <li>For personal mood and wellness tracking only</li>
+                <li>In compliance with applicable laws and regulations</li>
+                <li>Without attempting to reverse engineer or modify the App</li>
+            </ul>
+
+            <h3>Age Restrictions</h3>
+            <ul>
+                <li>You must be at least 13 years old to use MoodMate</li>
+                <li>Users under 18 should have parental/guardian permission</li>
+            </ul>
+
+            <h2 id="medical-disclaimer">5. Medical Disclaimer</h2>
+            
+            <div class="medical-disclaimer">
+                <h3>IMPORTANT MEDICAL DISCLAIMER</h3>
+                <p>MoodMate is NOT a medical device, diagnostic tool, or treatment for mental health conditions. The App:</p>
+                <ul>
+                    <li>Does not provide medical advice, diagnosis, or treatment</li>
+                    <li>Should not be used as a substitute for professional medical care</li>
+                    <li>Cannot detect or diagnose mental health conditions</li>
+                    <li>Is not intended to replace therapy or medication</li>
+                </ul>
+            </div>
+
+            <div class="emergency-info">
+                <h4>If you are experiencing a mental health emergency, please:</h4>
+                <ul>
+                    <li>Contact emergency services (911, 988, etc.)</li>
+                    <li>Reach out to a mental health professional</li>
+                    <li>Contact a crisis helpline immediately</li>
+                </ul>
+                <p><strong>Always consult with qualified healthcare providers for mental health concerns.</strong></p>
+            </div>
+
+            <h2 id="intellectual-property">6. Intellectual Property</h2>
+            
+            <h3>App Ownership</h3>
+            <ul>
+                <li>MoodMate and its content are owned by us and protected by copyright and trademark laws</li>
+                <li>You may not copy, modify, distribute, or sell any part of the App</li>
+            </ul>
+
+            <h3>Your Data</h3>
+            <ul>
+                <li>You retain all rights to your mood data and content</li>
+                <li>You can export and use your data as you see fit</li>
+            </ul>
+
+            <h2 id="liability">7. Limitation of Liability</h2>
+            <p><strong>TO THE MAXIMUM EXTENT PERMITTED BY LAW:</strong></p>
+            <ul>
+                <li>We provide MoodMate "as is" without warranties of any kind</li>
+                <li>We are not liable for any indirect, incidental, or consequential damages</li>
+                <li>Our total liability shall not exceed the amount you paid for the App (which is currently free)</li>
+                <li>We are not responsible for any harm resulting from your use of the App</li>
+            </ul>
+
+            <h2 id="availability">8. App Availability and Updates</h2>
+            
+            <h3>Service Availability</h3>
+            <ul>
+                <li>We strive to keep MoodMate available, but cannot guarantee uninterrupted access</li>
+                <li>We may modify, suspend, or discontinue the App at any time</li>
+                <li>Your local data will remain on your device even if the App is discontinued</li>
+            </ul>
+
+            <h3>Updates</h3>
+            <ul>
+                <li>We may release updates to improve functionality and security</li>
+                <li>Some updates may be required for continued use</li>
+                <li>We recommend keeping the App updated to the latest version</li>
+            </ul>
+
+            <h2 id="termination">9. Termination</h2>
+            
+            <h3>By You</h3>
+            <ul>
+                <li>You may stop using MoodMate at any time</li>
+                <li>Uninstalling the App will permanently delete all your local data</li>
+            </ul>
+
+            <h3>By Us</h3>
+            <ul>
+                <li>We may terminate access to our services if these Terms are violated</li>
+                <li>We will provide reasonable notice when possible</li>
+            </ul>
+
+            <h2 id="changes">10. Changes to Terms</h2>
+            <p>We may modify these Terms from time to time. We will notify users of significant changes through:</p>
+            <ul>
+                <li>App store update notes</li>
+                <li>In-app notifications</li>
+                <li>Website announcements</li>
+            </ul>
+            <p>Continued use of the App after changes constitutes acceptance of the new Terms.</p>
+
+            <h2>11. Governing Law</h2>
+            <p>These Terms are governed by the laws of the United States and the state in which our company is incorporated, without regard to conflict of law principles.</p>
+
+            <h2 id="contact">12. Contact Information</h2>
+            <div class="contact-info">
+                <p>If you have questions about these Terms of Service, please contact us:</p>
+                <p><strong>Email:</strong> <a href="mailto:mohsinnisarbutt60@gmail.com">mohsinnisarbutt60@gmail.com</a><br>
+                <strong>GitHub:</strong> <a href="https://github.com/muhammadmohsinnisar/MoodMate-Releases" target="_blank">https://github.com/muhammadmohsinnisar/MoodMate-Releases</a></p>
+            </div>
+
+            <h2>13. Severability</h2>
+            <p>If any provision of these Terms is found to be unenforceable, the remaining provisions will remain in full force and effect.</p>
+
+            <h2>14. Entire Agreement</h2>
+            <p>These Terms, together with our Privacy Policy, constitute the entire agreement between you and MoodMate regarding your use of the App.</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p><strong>By using MoodMate, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.</strong></p>
+            <p style="margin-top: 15px;"><em>For mental health resources and crisis support, please visit our website or contact local mental health services.</em></p>
+        </div>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('.nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add a subtle animation when page loads
+        window.addEventListener('load', function() {
+            document.querySelectorAll('.header, .nav, .content, .footer').forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+        });
+    </script>
+</body>
+</html>

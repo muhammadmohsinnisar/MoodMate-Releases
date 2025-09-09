@@ -1,0 +1,64 @@
+# GitHub Pages Configuration for MoodMate-Releases
+title: "MoodMate - Privacy-First Mental Health Tracker"
+description: "Beautiful mental health tracking with 100% local data storage. Your data stays on your device."
+url: "https://muhammadmohsinnisar.github.io"
+baseurl: "/MoodMate-Releases"
+
+# Site settings
+author: "Muhammad Mohsin Nisar"
+email: "mohsinnisarbutt60@gmail.com"
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+theme: minima
+
+# Plugins
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+
+# Collections
+collections:
+  releases:
+    output: true
+    permalink: /:collection/:name/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "default"
+      
+# SEO settings
+lang: en_US
+twitter:
+  username: 
+facebook:
+  app_id: 
+  publisher: 
+
+# Social links
+github_username: muhammadmohsinnisar
+google_play_url: "https://play.google.com/store/apps/details?id=com.mohsin.moodmate"
+
+# Privacy and legal
+privacy_policy_url: "/MoodMate-Releases/privacy-policy.html"
+terms_of_service_url: "/MoodMate-Releases/terms-of-service.html"
+
+# Exclude from processing
+exclude:
+  - README.md
+  - LICENSE
+  - CHANGELOG.md
+  - USER_GUIDE.md
+  - vendor
+  - .bundle
+  - .sass-cache
+  - .jekyll-cache
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - package.json
