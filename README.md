@@ -8,7 +8,7 @@
 
 MoodMate is a beautiful, privacy-first mood tracking application designed with scientific principles and mental health best practices. Track your emotional wellness with complete data control and professional-grade insights.
 
-![MoodMate Screenshots](screenshots/app-preview.png)
+![MoodMate Screenshots](screenshots/02_mood_selector.png)
 
 ---
 
@@ -83,9 +83,12 @@ MoodMate is built with **privacy as the foundation**:
 ## **🎨 Screenshots**
 
 <div style="display: flex; justify-content: space-around; flex-wrap: wrap;">
-  <img src="screenshots/Mood_selector.png" alt="Mood Selection" width="200"/>
-  <img src="screenshots/Mood_stats.png" alt="Analytics Dashboard" width="200"/>
-  <img src="screenshots/Mood_history.png" alt="Mood History" width="200"/>
+  <img src="screenshots/01_onboarding.png" alt="Welcome Onboarding" width="200"/>
+  <img src="screenshots/02_mood_selector.png" alt="Mood Selection" width="200"/>
+  <img src="screenshots/03_mood_dialog.png" alt="Mood Input Dialog" width="200"/>
+  <img src="screenshots/04_history.png" alt="Mood History" width="200"/>
+  <img src="screenshots/05_insights.png" alt="Analytics & Insights" width="200"/>
+  <img src="screenshots/06_settings.png" alt="Settings" width="200"/>
 </div>
 
 ---
