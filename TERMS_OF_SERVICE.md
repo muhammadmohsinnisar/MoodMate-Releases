@@ -1,6 +1,6 @@
 # Terms of Service for MoodMate
 
-**Last updated:** December 2024
+**Last updated:** March 2026
 
 ## 1. Acceptance of Terms
 

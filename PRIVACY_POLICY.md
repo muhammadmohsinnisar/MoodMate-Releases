@@ -1,6 +1,6 @@
 # Privacy Policy for MoodMate
 
-**Last updated:** December 2024
+**Last updated:** March 2026
 
 ## Introduction
 
